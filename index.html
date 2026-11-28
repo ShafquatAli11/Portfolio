@@ -1,0 +1,931 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shafquat Ali — CS Student &amp; Aspiring Data Analyst</title>
+    <meta
+      name="description"
+      content="Portfolio of Shafquat Ali, a CS student at Federal Urdu University (Islamabad) building Python, SQL, Web Development, and Technical SEO solutions."
+    />
+    <meta property="og:title" content="Shafquat Ali — CS Student &amp; Aspiring Data Analyst" />
+    <meta
+      property="og:description"
+      content="Portfolio of Shafquat Ali, showcasing Python, AI, SQL, Web Development, and SEO work."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <!-- Global Ambient Starfield & Subtle Grid Background -->
+    <canvas id="bg-starfield" class="bg-starfield" aria-hidden="true"></canvas>
+    <div class="bg-grid-overlay" aria-hidden="true"></div>
+
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a href="#top" class="brand-lockup">
+          <span class="brand-mark" aria-hidden="true">S</span>
+          <span class="brand-wordmark">Shafquat Ali</span>
+        </a>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+
+        <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+          <a href="#work" class="nav-link">Projects</a>
+          <a href="#skills" class="nav-link">Skills</a>
+          <a href="#seo" class="nav-link">SEO</a>
+          <a href="#experience" class="nav-link">Experience</a>
+          <a href="#about" class="nav-link">About</a>
+        </nav>
+
+        <div class="header-cta-wrap">
+          <a href="#contact" class="header-cta">Work With Me</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- 1. Hero Section (3D Wireframe + Perspective Grid + Portrait + Orbitals) -->
+      <section class="hero-section" aria-labelledby="hero-heading">
+        <div class="hero-perspective-floor" aria-hidden="true"></div>
+
+        <div class="container hero-container">
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <h1 id="hero-heading" class="hero-display-name">
+                <span class="name-solid">Shafquat</span>
+                <span class="name-outline">Ali</span>
+              </h1>
+
+              <p class="hero-role">CS Student &amp; Aspiring Data Analyst</p>
+
+              <p class="hero-subtitle">
+                Turning spreadsheets, SQL databases, and Python workflows into clear decisions for growing teams.
+              </p>
+
+              <div class="hero-actions">
+                <a href="#contact" class="btn-lime">
+                  <span>Work With Me</span>
+                  <span aria-hidden="true">→</span>
+                </a>
+                <a href="#work" class="btn-outline-dark">View Projects</a>
+              </div>
+
+              <p class="hero-sublink-row">
+                <span>Also ranking websites &amp; building backlinks.</span>
+                <a href="#seo" class="hero-inline-link">See SEO impact →</a>
+              </p>
+            </div>
+
+            <!-- Right Column: Geodesic Wireframe + Portrait + Orbital Rings -->
+            <div class="hero-visual-stage">
+              <svg
+                class="wireframe-sphere"
+                viewBox="0 0 360 360"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+                <g stroke="#C8F31D" stroke-opacity="0.24" stroke-width="1">
+                  <circle cx="180" cy="180" r="144" />
+                  <ellipse cx="180" cy="180" rx="144" ry="54" />
+                  <ellipse cx="180" cy="180" rx="144" ry="104" />
+                  <ellipse cx="180" cy="180" rx="54" ry="144" />
+                  <ellipse cx="180" cy="180" rx="104" ry="144" />
+                  <polygon points="180,36 304,110 304,250 180,324 56,250 56,110" />
+                  <polygon points="180,36 286,180 180,324 74,180" />
+                  <line x1="56" y1="110" x2="304" y2="250" />
+                  <line x1="304" y1="110" x2="56" y2="250" />
+                  <line x1="36" y1="180" x2="324" y2="180" />
+                  <line x1="180" y1="36" x2="180" y2="324" />
+                </g>
+              </svg>
+
+              <svg
+                class="orbital-rings orbital-back"
+                viewBox="0 0 420 220"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+                <ellipse
+                  cx="210"
+                  cy="110"
+                  rx="188"
+                  ry="46"
+                  transform="rotate(-11 210 110)"
+                  stroke="rgba(255,255,255,0.45)"
+                  stroke-width="2"
+                />
+                <ellipse
+                  cx="210"
+                  cy="110"
+                  rx="170"
+                  ry="38"
+                  transform="rotate(9 210 110)"
+                  stroke="#C8F31D"
+                  stroke-opacity="0.65"
+                  stroke-width="2.5"
+                />
+              </svg>
+
+              <div class="portrait-frame">
+                <div class="media-fallback portrait-fallback" aria-hidden="true">
+                  <span>SA</span>
+                </div>
+                <img
+                  src="/assets/aistudio/profile_pic0_8f286828.jpg"
+                  onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='public/assets/aistudio/profile_pic0_8f286828.jpg';}"
+                  alt="Portrait of Shafquat Ali in a formal black suit and tie"
+                  class="portrait-photo"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+
+              <svg
+                class="orbital-rings orbital-front"
+                viewBox="0 0 420 220"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+                <path
+                  d="M 48 122 C 110 166, 310 166, 372 96"
+                  stroke="#C8F31D"
+                  stroke-width="4"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M 28 96 C 102 152, 318 148, 392 84"
+                  stroke="rgba(255,255,255,0.88)"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                />
+                <circle cx="98" cy="144" r="6" fill="#C8F31D" />
+                <circle cx="98" cy="144" r="11" stroke="#C8F31D" stroke-opacity="0.35" stroke-width="2" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Animated Capability Marquee Divider (matching video ticker) -->
+      <div class="marquee-band" aria-hidden="true">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <span>Python &amp; AI Agents</span>
+            <span class="marquee-dot">·</span>
+            <span>SQL Databases</span>
+            <span class="marquee-dot">·</span>
+            <span>Web Development</span>
+            <span class="marquee-dot">·</span>
+            <span>Technical SEO</span>
+            <span class="marquee-dot">·</span>
+            <span>Excel &amp; Google Sheets</span>
+            <span class="marquee-dot">·</span>
+            <span>Google Search Console</span>
+            <span class="marquee-dot">·</span>
+          </div>
+          <div class="marquee-group">
+            <span>Python &amp; AI Agents</span>
+            <span class="marquee-dot">·</span>
+            <span>SQL Databases</span>
+            <span class="marquee-dot">·</span>
+            <span>Web Development</span>
+            <span class="marquee-dot">·</span>
+            <span>Technical SEO</span>
+            <span class="marquee-dot">·</span>
+            <span>Excel &amp; Google Sheets</span>
+            <span class="marquee-dot">·</span>
+            <span>Google Search Console</span>
+            <span class="marquee-dot">·</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. Selected Projects (Wide Alternating Editorial Showcase Rows 01, 02, 03) -->
+      <section class="section work-section" id="work" aria-labelledby="work-heading">
+        <div class="container">
+          <div class="section-header" data-reveal>
+            <div>
+              <p class="eyebrow-meta">Selected Projects</p>
+              <h2 id="work-heading" class="section-display-title">
+                <span class="title-solid">Built with code,</span>
+                <span class="title-muted">data, and purpose</span>
+              </h2>
+            </div>
+
+            <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+              <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">
+                All
+              </button>
+              <button type="button" class="filter-btn" data-filter="python" role="tab" aria-selected="false">
+                Python &amp; AI
+              </button>
+              <button type="button" class="filter-btn" data-filter="web-sql" role="tab" aria-selected="false">
+                Web &amp; SQL
+              </button>
+            </div>
+          </div>
+
+          <div class="projects-stack" id="projects-grid">
+            <!-- Project 01: Weather Check Dashboard -->
+            <article class="showcase-project-row" data-category="python" data-reveal style="--reveal-delay: 0ms;">
+              <div class="showcase-project-info">
+                <span class="showcase-index" aria-hidden="true">01</span>
+                <h3 class="showcase-title">Weather Check Dashboard</h3>
+                <p class="showcase-summary">
+                  Live weather dashboard built with Python, Streamlit, and OpenWeatherMap API.
+                </p>
+                <p class="showcase-stack">
+                  <span>Python</span>
+                  <span aria-hidden="true">·</span>
+                  <span>Streamlit</span>
+                  <span aria-hidden="true">·</span>
+                  <span>OpenWeatherMap API</span>
+                </p>
+                <div class="showcase-actions">
+                  <a
+                    href="https://weather-check-dashboard-bhbqio54rsbver85kgulyn.streamlit.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-lime btn-sm"
+                  >
+                    <span>Live Demo</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <a
+                    href="https://github.com/ShafquatAli11/Weather-Check-Dashboard"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-outline-dark btn-sm"
+                  >
+                    <span>GitHub Repo</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+
+              <button
+                type="button"
+                class="showcase-media-frame"
+                data-lightbox-src="src/assets/images/project_skycheck_weather_1795853356914.jpg"
+                data-lightbox-title="Weather Check Dashboard"
+                data-lightbox-caption="Live weather dashboard built with Python, Streamlit, and OpenWeatherMap API."
+                aria-label="Inspect Weather Check Dashboard preview"
+              >
+                <div class="media-fallback" aria-hidden="true">
+                  <span>Weather Check Dashboard</span>
+                </div>
+                <img
+                  src="src/assets/images/project_skycheck_weather_1795853356914.jpg"
+                  alt="Weather Check Dashboard displaying live temperature curves and city metrics"
+                  class="showcase-image"
+                  referrerpolicy="no-referrer"
+                  loading="lazy"
+                />
+                <span class="media-expand-hint" aria-hidden="true">Preview</span>
+              </button>
+            </article>
+
+            <!-- Project 02: CodePulse-AI (Reversed Alternating Row) -->
+            <article class="showcase-project-row is-reversed" data-category="python" data-reveal style="--reveal-delay: 80ms;">
+              <div class="showcase-project-info">
+                <span class="showcase-index" aria-hidden="true">02</span>
+                <h3 class="showcase-title">CodePulse-AI</h3>
+                <p class="showcase-summary">
+                  Multimodal codebase &amp; visual issue intelligence agent (Python / app.py powered by Graphify, Google Gemma 4 via Gemini API, and DigitalOcean) that helps developers spot bugs from code/screenshots, fix errors, and get end-to-end recommendations.
+                </p>
+                <p class="showcase-stack">
+                  <span>Python</span>
+                  <span aria-hidden="true">·</span>
+                  <span>Graphify</span>
+                  <span aria-hidden="true">·</span>
+                  <span>Google Gemma 4 / Gemini API</span>
+                  <span aria-hidden="true">·</span>
+                  <span>DigitalOcean</span>
+                </p>
+                <div class="showcase-actions">
+                  <a
+                    href="https://github.com/ShafquatAli11/CodePulse-AI"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-lime btn-sm"
+                  >
+                    <span>GitHub Repo</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+
+              <button
+                type="button"
+                class="showcase-media-frame"
+                data-lightbox-src="src/assets/images/project_codepulse_ai_1795867684611.jpg"
+                data-lightbox-title="CodePulse-AI"
+                data-lightbox-caption="Multimodal codebase and visual issue intelligence agent powered by Graphify, Google Gemma 4 via Gemini API, and DigitalOcean."
+                aria-label="Inspect CodePulse-AI preview"
+              >
+                <div class="media-fallback" aria-hidden="true">
+                  <span>CodePulse-AI</span>
+                </div>
+                <img
+                  src="src/assets/images/project_codepulse_ai_1795867684611.jpg"
+                  alt="CodePulse-AI interface showing code diagnostics and multimodal visual issue inspection"
+                  class="showcase-image"
+                  referrerpolicy="no-referrer"
+                  loading="lazy"
+                />
+                <span class="media-expand-hint" aria-hidden="true">Preview</span>
+              </button>
+            </article>
+
+            <!-- Project 03: Student Management System -->
+            <article class="showcase-project-row" data-category="web-sql" data-reveal style="--reveal-delay: 160ms;">
+              <div class="showcase-project-info">
+                <span class="showcase-index" aria-hidden="true">03</span>
+                <h3 class="showcase-title">Student Management System</h3>
+                <p class="showcase-summary">
+                  Built with C#, ASP.NET Core MVC, HTML/CSS/JS/Bootstrap, and SQL / Oracle Database; enables direct link access to student results and printable result cards alongside role-based access and academic tracking.
+                </p>
+                <p class="showcase-stack">
+                  <span>C#</span>
+                  <span aria-hidden="true">·</span>
+                  <span>ASP.NET Core MVC</span>
+                  <span aria-hidden="true">·</span>
+                  <span>HTML/CSS/JS/Bootstrap</span>
+                  <span aria-hidden="true">·</span>
+                  <span>SQL / Oracle</span>
+                </p>
+                <div class="showcase-actions">
+                  <a
+                    href="https://github.com/ShafquatAli11/StudentManagementSystem"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-lime btn-sm"
+                  >
+                    <span>GitHub Repo</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+
+              <button
+                type="button"
+                class="showcase-media-frame"
+                data-lightbox-src="src/assets/images/project_student_mgmt_1795867684607.jpg"
+                data-lightbox-title="Student Management System"
+                data-lightbox-caption="ASP.NET Core MVC and SQL / Oracle Database portal with direct student result links and printable result cards."
+                aria-label="Inspect Student Management System preview"
+              >
+                <div class="media-fallback" aria-hidden="true">
+                  <span>Student Management System</span>
+                </div>
+                <img
+                  src="src/assets/images/project_student_mgmt_1795867684607.jpg"
+                  alt="Student Management System web portal displaying grade tables and printable student result cards"
+                  class="showcase-image"
+                  referrerpolicy="no-referrer"
+                  loading="lazy"
+                />
+                <span class="media-expand-hint" aria-hidden="true">Preview</span>
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Skills (Animated Cards Grid) -->
+      <section class="section skills-section" id="skills" aria-labelledby="skills-heading">
+        <div class="container">
+          <div class="section-header" data-reveal>
+            <div>
+              <p class="eyebrow-meta">Core Capabilities</p>
+              <h2 id="skills-heading" class="section-display-title">
+                <span class="title-solid">Tools &amp; technical</span>
+                <span class="title-muted">skills I work with</span>
+              </h2>
+            </div>
+          </div>
+
+          <div class="skills-card-grid">
+            <article class="skill-card" data-reveal style="--reveal-delay: 0ms;">
+              <div class="skill-card-top">
+                <span class="skill-num">01</span>
+                <span class="skill-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="16 18 22 12 16 6" />
+                    <polyline points="8 6 2 12 8 18" />
+                  </svg>
+                </span>
+              </div>
+              <h3 class="skill-card-title">Python</h3>
+              <p class="skill-card-desc">Streamlit dashboards, APIs &amp; AI workflows.</p>
+            </article>
+
+            <article class="skill-card" data-reveal style="--reveal-delay: 50ms;">
+              <div class="skill-card-top">
+                <span class="skill-num">02</span>
+                <span class="skill-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <ellipse cx="12" cy="5" rx="9" ry="3" />
+                    <path d="M3 5v14a9 3 0 0 0 18 0V5" />
+                    <path d="M3 12a9 3 0 0 0 18 0" />
+                  </svg>
+                </span>
+              </div>
+              <h3 class="skill-card-title">SQL Database</h3>
+              <p class="skill-card-desc">Relational schemas, Oracle &amp; SQL Server queries.</p>
+            </article>
+
+            <article class="skill-card" data-reveal style="--reveal-delay: 100ms;">
+              <div class="skill-card-top">
+                <span class="skill-num">03</span>
+                <span class="skill-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="18" height="18" x="3" y="3" rx="2" />
+                    <path d="M3 9h18" />
+                    <path d="M9 21V9" />
+                  </svg>
+                </span>
+              </div>
+              <h3 class="skill-card-title">Web Development</h3>
+              <p class="skill-card-desc">HTML, CSS, JS, Bootstrap &amp; ASP.NET Core MVC.</p>
+            </article>
+
+            <article class="skill-card" data-reveal style="--reveal-delay: 150ms;">
+              <div class="skill-card-top">
+                <span class="skill-num">04</span>
+                <span class="skill-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 3v18h18" />
+                    <path d="m19 9-5 5-4-4-3 3" />
+                  </svg>
+                </span>
+              </div>
+              <h3 class="skill-card-title">MS Excel &amp; Google Sheets</h3>
+              <p class="skill-card-desc">Data cleaning, formulas &amp; trend tracking.</p>
+            </article>
+
+            <article class="skill-card" data-reveal style="--reveal-delay: 200ms;">
+              <div class="skill-card-top">
+                <span class="skill-num">05</span>
+                <span class="skill-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                    <path d="M14 2v6h6" />
+                    <path d="M8 13h8" />
+                    <path d="M8 17h5" />
+                  </svg>
+                </span>
+              </div>
+              <h3 class="skill-card-title">MS Office</h3>
+              <p class="skill-card-desc">Reporting, documentation &amp; presentations.</p>
+            </article>
+
+            <article class="skill-card" data-reveal style="--reveal-delay: 250ms;">
+              <div class="skill-card-top">
+                <span class="skill-num">06</span>
+                <span class="skill-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10" />
+                    <path d="M2 12h20" />
+                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                  </svg>
+                </span>
+              </div>
+              <h3 class="skill-card-title">Search Engine Optimization</h3>
+              <p class="skill-card-desc">On-Page, Off-Page &amp; Technical SEO execution.</p>
+            </article>
+
+            <article class="skill-card" data-reveal style="--reveal-delay: 300ms;">
+              <div class="skill-card-top">
+                <span class="skill-num">07</span>
+                <span class="skill-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8" />
+                    <path d="m21 21-4.3-4.3" />
+                  </svg>
+                </span>
+              </div>
+              <h3 class="skill-card-title">Google Search Console</h3>
+              <p class="skill-card-desc">Index coverage, query diagnostics &amp; CTR insights.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Dedicated SEO Showcase Card (matching Frame 00:06 Split Card + Wireframe Graphic + Big Metrics) -->
+      <section class="section seo-section" id="seo" aria-labelledby="seo-heading">
+        <div class="container">
+          <div class="seo-spotlight-panel" data-reveal>
+            <div class="seo-spotlight-left">
+              <p class="eyebrow-meta">SEO Showcase</p>
+              <h2 id="seo-heading" class="section-title">Ranking international sites with measurable execution</h2>
+              <p class="seo-lead">
+                Skilled in On-Page, Off-Page, and Technical SEO using SEMrush, Google Search Console, and related SEO tools.
+              </p>
+
+              <p class="seo-tools-line">
+                <span>On-Page SEO</span>
+                <span aria-hidden="true">·</span>
+                <span>Off-Page &amp; Link Building</span>
+                <span aria-hidden="true">·</span>
+                <span>Technical Audits</span>
+                <span aria-hidden="true">·</span>
+                <span>SEMrush</span>
+                <span aria-hidden="true">·</span>
+                <span>Google Search Console</span>
+              </p>
+
+              <div class="seo-cta-row">
+                <a href="#contact" class="btn-lime btn-sm">
+                  <span>Request SEO Audit</span>
+                  <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="seo-spotlight-right">
+              <!-- Animated 3D Wireframe Atom Accent + Metrics -->
+              <div class="seo-orbit-header" aria-hidden="true">
+                <svg class="seo-atom-svg" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <ellipse cx="60" cy="60" rx="50" ry="18" transform="rotate(-24 60 60)" stroke="rgba(255,255,255,0.45)" stroke-width="1.5" />
+                  <ellipse cx="60" cy="60" rx="50" ry="18" transform="rotate(24 60 60)" stroke="#C8F31D" stroke-opacity="0.7" stroke-width="1.5" />
+                  <ellipse cx="60" cy="60" rx="18" ry="50" stroke="rgba(255,255,255,0.28)" stroke-width="1.2" />
+                  <circle cx="60" cy="60" r="4" fill="#C8F31D" />
+                </svg>
+
+                <svg class="seo-trajectory-svg" viewBox="0 0 240 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M6 52 C 42 48, 72 36, 108 32 C 144 28, 178 16, 232 6 L 232 54 L 6 54 Z"
+                    fill="url(#seoGlowFill)"
+                  />
+                  <path
+                    class="seo-curve-path"
+                    d="M6 52 C 42 48, 72 36, 108 32 C 144 28, 178 16, 232 6"
+                    stroke="#C8F31D"
+                    stroke-width="2.5"
+                    stroke-linecap="round"
+                  />
+                  <circle cx="232" cy="6" r="4" fill="#C8F31D" />
+                  <defs>
+                    <linearGradient id="seoGlowFill" x1="119" y1="6" x2="119" y2="54" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#C8F31D" stop-opacity="0.24" />
+                      <stop offset="100%" stop-color="#C8F31D" stop-opacity="0" />
+                    </linearGradient>
+                  </defs>
+                </svg>
+              </div>
+
+              <div class="seo-metrics-grid">
+                <div class="seo-metric-box">
+                  <span class="seo-metric-value" data-count-target="11" data-count-suffix="+">11+</span>
+                  <span class="seo-metric-label">Foreign Websites Ranked</span>
+                </div>
+                <div class="seo-metric-box">
+                  <span class="seo-metric-value" data-count-target="1000" data-count-suffix="+">1,000+</span>
+                  <span class="seo-metric-label">Backlinks Built</span>
+                </div>
+                <div class="seo-metric-box">
+                  <span class="seo-metric-value" data-count-target="100" data-count-suffix="+">100+</span>
+                  <span class="seo-metric-label">Citations Built</span>
+                </div>
+              </div>
+
+              <button
+                type="button"
+                class="seo-visual-card"
+                data-lightbox-src="src/assets/images/seo_analytics_showcase_1795867685385.jpg"
+                data-lightbox-title="SEO Performance &amp; Ranking Showcase"
+                data-lightbox-caption="Organic traffic growth, backlink velocity, and international keyword rankings powered by SEMrush and Google Search Console."
+                aria-label="Inspect SEO analytics dashboard visual"
+              >
+                <div class="media-fallback" aria-hidden="true">
+                  <span>SEO Analytics Showcase</span>
+                </div>
+                <img
+                  src="src/assets/images/seo_analytics_showcase_1795867685385.jpg"
+                  alt="Dark mode SEO dashboard displaying organic traffic growth, backlink profile bars, and global rankings"
+                  class="seo-showcase-img"
+                  referrerpolicy="no-referrer"
+                  loading="lazy"
+                />
+                <span class="media-expand-hint" aria-hidden="true">Preview</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Experience Section (Structured Timeline Panel matching Frame 00:08) -->
+      <section class="section experience-section" id="experience" aria-labelledby="experience-heading">
+        <div class="container">
+          <div class="experience-panel" data-reveal>
+            <div class="experience-panel-head">
+              <div>
+                <p class="eyebrow-meta">Experience &amp; Volunteering</p>
+                <h2 id="experience-heading" class="section-title">Practical roles across SEO, conferences &amp; research</h2>
+              </div>
+            </div>
+
+            <div class="experience-rows">
+              <article class="exp-row">
+                <div class="exp-row-main">
+                  <h3 class="exp-title">SEO Internship — SamLocals</h3>
+                  <p class="exp-desc">
+                    Handled On-Page, Off-Page, and Technical SEO audits, citations, backlinks, and search performance tracking.
+                  </p>
+                </div>
+                <div class="exp-row-meta">
+                  <span class="exp-duration">3 Months · May 14 – Aug 14</span>
+                  <span class="exp-role-label">Internship</span>
+                </div>
+              </article>
+
+              <article class="exp-row">
+                <div class="exp-row-main">
+                  <h3 class="exp-title">WordCamp26 Islamabad (WCISB26)</h3>
+                  <p class="exp-desc">
+                    Managed the registration desk and supported attendee onboarding.
+                  </p>
+                </div>
+                <div class="exp-row-meta">
+                  <span class="exp-duration">2 Days</span>
+                  <span class="exp-role-label">Volunteer</span>
+                </div>
+              </article>
+
+              <article class="exp-row">
+                <div class="exp-row-main">
+                  <h3 class="exp-title">SDPI International Conference (Sustainable Development Policy Institute)</h3>
+                  <p class="exp-desc">
+                    Served as Head managing the Social Media Team.
+                  </p>
+                </div>
+                <div class="exp-row-meta">
+                  <span class="exp-duration">Nov 2 – Nov 5</span>
+                  <span class="exp-role-label">Volunteer · Head</span>
+                </div>
+              </article>
+
+              <article class="exp-row">
+                <div class="exp-row-main">
+                  <h3 class="exp-title">Youth Leadership Program (YLP) — Combine Foundation</h3>
+                  <p class="exp-desc">
+                    Working as Researcher and Content Creator.
+                  </p>
+                </div>
+                <div class="exp-row-meta">
+                  <span class="exp-duration">Oct 1, 2026 – Mar 30, 2027 (Online)</span>
+                  <span class="exp-role-label">Volunteer (Ongoing)</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. About & Find Me Split (matching Frame 00:09) -->
+      <section class="section about-section" id="about" aria-labelledby="about-heading">
+        <div class="container">
+          <div class="about-split-grid" data-reveal>
+            <div class="about-bio-col">
+              <p class="eyebrow-meta">About</p>
+              <h2 id="about-heading" class="section-display-title">
+                <span class="title-solid">Building data fluency</span>
+                <span class="title-muted">alongside engineering</span>
+              </h2>
+              <p class="bio-text">
+                Computer Science student at Federal Urdu University (Islamabad) building toward Data Analysis with practical work in Python, SQL, and SEO. Focused on clear execution, honest documentation, and steady growth.
+              </p>
+            </div>
+
+            <div class="find-me-box">
+              <div class="find-me-head">
+                <img
+                  src="/assets/aistudio/profile_pic0_8f286828.jpg"
+                  onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='public/assets/aistudio/profile_pic0_8f286828.jpg';}"
+                  alt="Shafquat Ali"
+                  class="about-avatar"
+                  referrerpolicy="no-referrer"
+                />
+                <div>
+                  <h3 class="find-me-title">Find me</h3>
+                  <p class="about-submeta">Federal Urdu University · Islamabad</p>
+                </div>
+              </div>
+
+              <div class="find-me-rows">
+                <a href="https://github.com/ShafquatAli11" target="_blank" rel="noopener noreferrer" class="find-me-row">
+                  <span class="find-label">GitHub</span>
+                  <span class="find-handle">@ShafquatAli11 ↗</span>
+                </a>
+                <a href="https://www.linkedin.com/in/shafquat-ali-68522540b" target="_blank" rel="noopener noreferrer" class="find-me-row">
+                  <span class="find-label">LinkedIn</span>
+                  <span class="find-handle">Shafquat Ali ↗</span>
+                </a>
+                <a href="https://x.com/Shafqat93599950" target="_blank" rel="noopener noreferrer" class="find-me-row">
+                  <span class="find-label">X (Twitter)</span>
+                  <span class="find-handle">@Shafqat93599950 ↗</span>
+                </a>
+                <a href="mailto:shafquatali1819@gmail.com" class="find-me-row">
+                  <span class="find-label">Email</span>
+                  <span class="find-handle">shafquatali1819@gmail.com</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Contact ("Tell me what you need" matching Frame 00:09–00:10) -->
+      <section class="section contact-section" id="contact" aria-labelledby="contact-heading">
+        <div class="container">
+          <div class="contact-header-block" data-reveal>
+            <p class="eyebrow-meta">Contact</p>
+            <h2 id="contact-heading" class="section-display-title">
+              <span class="title-solid">Tell me what</span>
+              <span class="title-muted">you need</span>
+            </h2>
+            <p class="section-lead">
+              Reach out for data workflows, Python/SQL builds, or SEO projects—or write directly to
+              <a href="mailto:shafquatali1819@gmail.com" class="inline-accent-link">shafquatali1819@gmail.com</a>.
+            </p>
+            <div class="contact-quick-actions">
+              <button
+                type="button"
+                class="btn-outline-dark btn-sm"
+                id="copy-email-btn"
+                data-copy-value="shafquatali1819@gmail.com"
+              >
+                Copy Email Address
+              </button>
+              <a
+                href="https://github.com/ShafquatAli11"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-outline-dark btn-sm"
+              >
+                GitHub ↗
+              </a>
+              <a
+                href="https://www.linkedin.com/in/shafquat-ali-68522540b"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-outline-dark btn-sm"
+              >
+                LinkedIn ↗
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-form-panel" data-reveal style="--reveal-delay: 80ms;">
+            <h3 class="form-panel-title">Or send a message from here</h3>
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-split">
+                <div class="form-row">
+                  <label for="contact-name" class="form-label">Name</label>
+                  <input
+                    type="text"
+                    id="contact-name"
+                    name="name"
+                    class="form-input"
+                    placeholder="Your name"
+                    autocomplete="name"
+                    required
+                  />
+                  <span class="field-error" id="error-name" aria-live="polite"></span>
+                </div>
+
+                <div class="form-row">
+                  <label for="contact-email" class="form-label">Email</label>
+                  <input
+                    type="email"
+                    id="contact-email"
+                    name="email"
+                    class="form-input"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                    required
+                  />
+                  <span class="field-error" id="error-email" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <label for="contact-message" class="form-label">Message</label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows="4"
+                  class="form-input form-textarea"
+                  placeholder="Tell me briefly about your project or inquiry."
+                  required
+                ></textarea>
+                <span class="field-error" id="error-message" aria-live="polite"></span>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn-lime">
+                  <span>Send Message</span>
+                  <span aria-hidden="true">→</span>
+                </button>
+              </div>
+
+              <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer with Outlined Brand Display & Perspective Grid Floor (matching Frame 00:11–00:12) -->
+    <footer class="site-footer">
+      <div class="footer-perspective-floor" aria-hidden="true"></div>
+
+      <div class="container footer-container">
+        <div class="footer-wordmark-display" aria-hidden="true">Shafquat Ali</div>
+
+        <div class="footer-grid">
+          <div class="footer-brand-col">
+            <a href="#top" class="brand-lockup">
+              <span class="brand-mark" aria-hidden="true">S</span>
+              <span class="brand-wordmark">Shafquat Ali</span>
+            </a>
+            <p class="footer-tagline">CS Student &amp; Aspiring Data Analyst in Islamabad.</p>
+            <a href="mailto:shafquatali1819@gmail.com" class="footer-email">shafquatali1819@gmail.com</a>
+          </div>
+
+          <div class="footer-nav-col">
+            <a href="#work">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#seo">SEO</a>
+            <a href="#experience">Experience</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+          </div>
+
+          <div class="footer-social-col">
+            <a href="https://github.com/ShafquatAli11" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/shafquat-ali-68522540b" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a href="https://x.com/Shafqat93599950" target="_blank" rel="noopener noreferrer">X (Twitter) ↗</a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="footer-copy">© <span id="current-year">2026</span> Shafquat Ali</p>
+          <a href="#top" class="footer-top-link">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div
+      class="lightbox-overlay"
+      id="lightbox-overlay"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="lightbox-title"
+      hidden
+    >
+      <div class="lightbox-dialog">
+        <div class="lightbox-header">
+          <h3 id="lightbox-title" class="lightbox-title"></h3>
+          <button
+            type="button"
+            class="lightbox-close"
+            id="lightbox-close"
+            aria-label="Close preview"
+          >
+            ✕
+          </button>
+        </div>
+        <div class="lightbox-media">
+          <img id="lightbox-img" src="" alt="" referrerpolicy="no-referrer" />
+        </div>
+        <p id="lightbox-caption" class="lightbox-caption"></p>
+      </div>
+    </div>
+  </body>
+</html>
